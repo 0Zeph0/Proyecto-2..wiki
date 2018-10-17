@@ -5,3 +5,4 @@
 
 **Lectura de proyecto 16/10/2018**
 *   Se hizo una reunión  para analizar  los errores  que se  están dando en el algoritmo genético, se discuten  cual será la estructura de los soldados a la hora de desplazarse  por la matriz del juego.
+ * Luego de 4 horas  de intentar  resolver la repetición de los números  random, se pudo  resolver el problema, es explica ámpliamente en la sección de problemas encontrados
