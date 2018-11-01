@@ -3,6 +3,12 @@
  surge una duda inicial de forma  con respecto a la redacción del proyecto.
 1.  en la sección **a** del proyecto  habla de una pantalla **[inicio]**, no se especifica  el  tipo de tablero  con el que va a iniciar el  juego. 
 
-**Lectura de proyecto 16/10/2018**
+**Reunión 16/10/2018**
 *   Se hizo una reunión  para analizar  los errores  que se  están dando en el algoritmo genético, se discuten  cual será la estructura de los soldados a la hora de desplazarse  por la matriz del juego.
  * Luego de 4 horas  de intentar  resolver la repetición de los números  random, se pudo  resolver el problema, es explica ámpliamente en la sección de problemas encontrados
+
+**Dudas 18/10/2018**
+
+* Al analizar la lógica de avance de  los soldados en la primer pantalla del juego, nace la duda de cual algoritmo de ruta más corta se debe  utilizar para  que los soldados capturen la primer gema del Juego.Posterior  a la consulta con el profesor se  decide  usar el algortimo, que siga en linea recta de punto de salida al punto  donde  se desee que lleguen los soldados.
+*Se decide que el Frame para la proyección de los algoritmos en pantalla se van a realizar con SFML.
+* 
