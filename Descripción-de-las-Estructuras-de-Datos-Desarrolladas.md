@@ -8,9 +8,11 @@
 
 
 ****Colas****
-* Estaestructura se diferencia de la pila  porque  su proncipio de insersión de datos  es LIFO(Last In, First Out), esto quiere decir que, úlltimos datos en entrar son los primeros en salir, el próposito de su uso es parecido a las pilas pero en este caso se quiere utilizar para dar la ruta a seguir por los soldados.
+* Esta estructura se diferencia de la pila  porque  su principio de inserción de datos  es LIFO(Last In, First Out), esto quiere decir que, últimos datos en entrar son los primeros en salir, el propósito de su uso es parecido a las pilas pero en este caso se quiere utilizar para dar la ruta a seguir por los soldados.
 
 
 
 **Grafo**
+
+ * Esta extrutura va a permitir establecer una reciaón entre varios  datos.Los grafos, están compuestos  por  vértices y aristas, los vértices al igual que en la lista simplemente enlazada, son un tipo de nodos donde se guarda el dato y demás atributos, la arista va a ser  la relación  de uníon entre cada vértice y  estas pueden tener pesos que indican el tipo de relación que va a haber entre  entre vértice y vértice.
 
