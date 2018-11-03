@@ -33,3 +33,27 @@ Linea-Vista
 Esta forma de buscar una ruta de un punto a otro consiste en seguir en linea recta desde el punto de partida hasta el destino y si en el camino se encuentra un obstaculo que empida seguir la linea recta entonces se intenta bordiarlo hasta lograr pasar y seguir en linea hasta el destino. Esta forma de buscar una ruta es la menos eficiente pues debido a la poca planificacion del camino es posible que se termine recorriendo la distancia mas larga, sin embargo este algoritmo es el menos complejo de desarrollar.
 
 **Algoritmos Genéticos **
+
+Los algoritmos genéticos (AG) son algoritmos de búsqueda heurística adaptativa que pertenecen a la mayor parte de los algoritmos evolutivos. Los algoritmos genéticos se basan en las ideas de la selección natural y la genética. Se trata de una explotación inteligente de la búsqueda aleatoria provista de datos históricos para dirigir la búsqueda hacia la región de mejor desempeño en el espacio de la solución. Se utilizan comúnmente para generar soluciones de alta calidad para problemas de optimización y problemas de búsqueda.
+
+Los algoritmos genéticos simulan el proceso de selección natural, lo que significa que aquellas especies que pueden adaptarse a los cambios en su entorno son capaces de sobrevivir y reproducirse y pasar a la siguiente generación. En palabras simples, simulan la "supervivencia del más apto" entre individuos de generaciones consecutivas para resolver un problema. Cada generación consta de una población de individuos y cada individuo representa un punto en el espacio de búsqueda y una posible solución. Cada individuo se representa como una cadena de caracteres / entero / flotante / bits.
+
+Fitness:
+
+Se otorga un puntaje de aptitud física a cada individuo que muestra la capacidad de un individuo para "competir". Se busca el individuo que tiene una puntuación de aptitud física óptima (o casi óptima).
+
+Los AG mantienen la población de n individuos (cromosoma / soluciones) junto con sus puntuaciones de aptitud física. Las personas con mejores puntuaciones de aptitud física tienen más posibilidades de reproducirse que otras. Se seleccionan los individuos con mejores calificaciones de aptitud física que se aparean y producen mejores descendientes al combinar los cromosomas de los padres. El tamaño de la población es estático, por lo que la sala debe crearse para los recién llegados. Entonces, algunas personas mueren y son reemplazadas por recién llegados que eventualmente crean una nueva generación cuando todas las oportunidades de apareamiento de la vieja población se agotan. Se espera que a lo largo de generaciones sucesivas lleguen mejores soluciones, mientras que las que menos se adaptan mueren.
+
+Cada nueva generación tiene en promedio de "mejores genes" que el individuo (solución) de las generaciones anteriores. Así, cada nueva generación tiene mejores "soluciones parciales" que las generaciones anteriores. Una vez que las crías produjeron no tener una diferencia significativa con las crías producidas por poblaciones anteriores, la población es convergente. Se dice que el algoritmo converge a un conjunto de soluciones para el problema.
+
+Selection:
+
+La idea es dar preferencia a los individuos con buenos puntajes de condición física y permitirles transmitir los genes a las generaciones sucesivas.
+
+CrossOver:
+
+Esto representa el apareamiento entre individuos. Se seleccionan dos individuos usando el operador de selección y los sitios de cruce se eligen al azar. Luego, los genes en estos sitios de cruce se intercambian, creando así un individuo completamente nuevo (descendencia).
+
+Mutation:
+
+La idea clave es insertar genes aleatorios en la descendencia para mantener la diversidad en la población para evitar la convergencia prematura.
