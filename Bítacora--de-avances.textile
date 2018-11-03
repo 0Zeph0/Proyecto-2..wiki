@@ -11,5 +11,9 @@
 
 * Al analizar la lógica de avance de  los soldados en la primer pantalla del juego, nace la duda de cual algoritmo de ruta más corta se debe  utilizar para  que los soldados capturen la primer gema del Juego.Posterior  a la consulta con el profesor se  decide  usar el algoritmo, que siga en linea recta de punto de salida al punto  donde  se desee que lleguen los soldados.
 *Se decide que el Frame para la proyección de los algoritmos en pantalla se van a realizar con SFML.
- **19/10/2018**
+ 
+
+**19/10/2018**
+
+
 * Se distribuyen tareas  por orden de criticidad, empezando por la interpretación del funcionamiento del algoritmo genético, y  implementación  de estructuras de datos  que se van a necesitar para la siguiente iteración. 
