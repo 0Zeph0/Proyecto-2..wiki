@@ -2,3 +2,5 @@
 
  El algoritmo Genético tiene  una lógica implementada por el  compañero 0Zeph0, el cual se basa  en la creación de  un nuevo individuo por  una manipulación de  números Random, el problema  era  que básicamente, a la hora de ejecutar   la lógica  que se programó  se esperaba obtener  un Array  de los nuevos miembros mutados, pero el numero Random solo se ejecutaba  una única vez y se repetía  en todos los elementos en la mutación  y no se creaban  los números aleatorios que se necesitaban  para calcular  el fitness, lo que provocaba que no se produjeran nuevos  números para agregarlos a la nueva población. 
  la solución   fue eliminar  el método **srand(time(NULL))**  de la clase random, y así se eliminó el error de que se repitiera el mismo número aleatorio.
+
+****
